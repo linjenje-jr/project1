@@ -1,4 +1,3 @@
-#from bank2 import account_
 accounts = {}
 blocked_accounts = {}
 balance = {}
@@ -130,6 +129,3 @@ def log_in():
 while True:
     open_account()
     log_in()
-    
- 
-
